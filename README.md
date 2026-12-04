@@ -25,9 +25,9 @@ Academic studies completed.
 
 | Project | What it demonstrates | Project stack |
 | --- | --- | --- |
-| [TREVORA](https://github.com/tharanikan454/TREVORA) | University community platform. I contributed frontend development and software testing in a five-person academic team. | HTML, CSS, JavaScript, PHP, MySQL/MariaDB |
+| [TREVORA](https://github.com/tharanikan454/trevora-academic) | University community platform. I contributed frontend development and software testing in a five-person academic team. | HTML, CSS, JavaScript, PHP, MySQL/MariaDB |
 | [PrintXpress](https://github.com/tharanikan454/printxpress-android-app) | Android prototype for selecting print products, choosing artwork and tracking local demo orders. | Java, Android SDK, XML, SQLite |
-| [GlobeTrek Adventures](projects/globetrek-adventures.md) | Academic travel website with destination guides, a travel catalogue, customer accounts, enquiries and booking requests. | HTML, CSS, JavaScript, PHP, MySQL/MariaDB |
+| [GlobeTrek Adventures](https://github.com/tharanikan454/globetrek-adventures-portfolio) | Academic travel website with destination guides, a travel catalogue, customer accounts, enquiries and booking requests. | HTML, CSS, JavaScript, PHP, MySQL/MariaDB |
 | [MediCare LK](https://github.com/tharanikan454/medicare-lk) | Patient-side Android prototype for browsing demo services, managing appointments and receiving reminders. | Java, AndroidX, Room, SQLite, WorkManager |
 
 ## Future Learning Interests

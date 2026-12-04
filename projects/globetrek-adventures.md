@@ -14,6 +14,6 @@ The public pages use HTML, CSS and JavaScript. PHP handles account sessions and 
 
 I verified customer registration and sign-in, enquiry submission, booking creation, and sign-in to the staff and administrator dashboards using fictional local test accounts.
 
-The source package is under publication review. This page summarises the supplied academic edition.
+The academic edition includes the source, local installation instructions, demo database schema and verification notes. [GlobeTrek Adventures source repository](https://github.com/tharanikan454/globetrek-adventures-portfolio)
 
 [Back to featured projects](../README.md#featured-projects)
